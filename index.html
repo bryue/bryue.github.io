@@ -3,1154 +3,192 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ff5a24" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#16120f" media="(prefers-color-scheme: dark)" />
+    <title>Brandon Yue - Software Engineer</title>
+    <meta name="description" content="Brandon Yue is a software engineer with a background in mobile security, performance and computer systems. MIT graduate with experience at Microsoft." />
+    <link rel="canonical" href="https://www.brandonyue.com/" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any" />
     <link rel="icon" href="favicon.png" type="image/png" />
-    <title>Brandon Yue - Software Engineer</title>
-    <meta name="description" content="Brandon Yue — Software Engineer specializing in performance engineering, security, and mobility. MIT graduate with experience at Microsoft.">
-    <link rel="canonical" href="https://www.brandonyue.com/" />
-    <meta property="og:title" content="Brandon Yue - Software Engineer">
-    <meta property="og:description" content="Software Engineer specializing in performance engineering, security, and mobility. MIT graduate with experience at Microsoft.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.brandonyue.com/">
-    <meta property="og:image" content="https://www.brandonyue.com/assets/images/Robotics_Picture.jpeg">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Brandon Yue - Software Engineer">
-    <meta name="twitter:description" content="Software Engineer specializing in performance engineering, security, and mobility. MIT graduate with experience at Microsoft.">
-    <meta name="twitter:image" content="https://www.brandonyue.com/assets/images/Robotics_Picture.jpeg">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta property="og:title" content="Brandon Yue - Software Engineer" />
+    <meta property="og:description" content="Mobile security, performance and computer systems. MIT graduate with experience at Microsoft." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.brandonyue.com/" />
+    <meta property="og:image" content="https://www.brandonyue.com/assets/images/link-preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The name Brandon Yue drawn in dots" />
+    <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Brandon Yue",
-      "url": "https://www.brandonyue.com",
-      "jobTitle": "Software Engineer",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "Microsoft"
-      },
-      "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": "Massachusetts Institute of Technology"
-      },
-      "knowsAbout": ["Performance Engineering", "Security", "Android", "Kotlin", "Python", "C++"],
-      "sameAs": [
-        "https://www.linkedin.com/in/brandon-y-51365a14a/",
-        "https://github.com/bryue"
-      ]
-    }
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Brandon Yue",
+        "url": "https://www.brandonyue.com",
+        "jobTitle": "Software Engineer",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Massachusetts Institute of Technology"
+        },
+        "knowsAbout": ["Performance Engineering", "Security", "Android", "Kotlin", "Python", "C++"],
+        "sameAs": [
+          "https://www.linkedin.com/in/brandon-y-51365a14a/"
+        ]
+      }
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="image"
-      imagesrcset="assets/images/Robotics_Picture-400w.webp 400w, assets/images/Robotics_Picture-530w.webp 530w"
-      imagesizes="400px"
-      type="image/webp"
-    />
-    <style>
-/* Design Tokens */
-:root {
-    color-scheme: dark;
-    --color-primary: #1e90ff;
-    --color-primary-dark: #0066cc;
-    --color-primary-light: #00bfff;
-    --color-primary-highlight: #87ceeb;
-    --color-bg: #0a0a0a;
-    --color-surface: rgba(255, 255, 255, 0.05);
-    --color-surface-hover: rgba(255, 255, 255, 0.1);
-    --color-surface-active: rgba(255, 255, 255, 0.2);
-    --color-text: #ffffff;
-    --color-text-muted: #d0d0d0;
-    --color-text-subtle: #b0b0b0;
-    --color-accent-bg: rgba(30, 144, 255, 0.1);
-    --color-accent-bg-hover: rgba(30, 144, 255, 0.2);
-    --color-accent-shadow: rgba(30, 144, 255, 0.3);
-    --radius-card: 20px;
-    --radius-button: 12px;
-    --blur-glass: 20px;
-}
-
-/* Reset and Base Styles */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-    scrollbar-width: thin;
-    scrollbar-color: var(--color-primary) #1a1a1a;
-}
-
-body {
-    font-family: 'Inter', sans-serif;
-    line-height: 1.6;
-    color: var(--color-text);
-    overflow-x: hidden;
-    background: var(--color-bg);
-}
-
-/* Background and Animations */
-.background-gradient {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 25%, #16213e 50%, #0f3460 75%, #0a0a0a 100%);
-    z-index: -2;
-}
-
-.floating-shapes {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: -1;
-    overflow: hidden;
-}
-
-.shape {
-    position: absolute;
-    border-radius: 50%;
-    background: linear-gradient(45deg, rgba(30, 144, 255, 0.1), rgba(0, 100, 200, 0.05));
-    animation: float 20s infinite ease-in-out;
-}
-
-.shape-1 {
-    width: 200px;
-    height: 200px;
-    top: 10%;
-    left: 10%;
-    animation-delay: 0s;
-}
-
-.shape-2 {
-    width: 150px;
-    height: 150px;
-    top: 60%;
-    right: 10%;
-    animation-delay: 5s;
-}
-
-.shape-3 {
-    width: 100px;
-    height: 100px;
-    bottom: 20%;
-    left: 20%;
-    animation-delay: 10s;
-}
-
-.shape-4 {
-    width: 120px;
-    height: 120px;
-    top: 30%;
-    right: 30%;
-    animation-delay: 15s;
-}
-
-@keyframes float {
-    0%, 100% { transform: translateY(0px) rotate(0deg); }
-    25% { transform: translateY(-20px) rotate(90deg); }
-    50% { transform: translateY(-40px) rotate(180deg); }
-    75% { transform: translateY(-20px) rotate(270deg); }
-}
-
-/* Skip navigation link */
-.skip-link {
-    position: absolute;
-    top: -100%;
-    left: 0;
-    padding: 1rem;
-    background: var(--color-primary);
-    color: white;
-    z-index: 1001;
-    text-decoration: none;
-    font-weight: 600;
-    border-radius: 0 0 var(--radius-button) 0;
-}
-
-.skip-link:focus {
-    top: 0;
-}
-
-/* Inline SVG icons */
-.icon {
-    width: 1em;
-    height: 1em;
-    fill: currentColor;
-    vertical-align: -0.125em;
-}
-
-/* Glass Morphism Effect */
-.glass {
-    background: var(--color-surface);
-    backdrop-filter: blur(var(--blur-glass));
-    border: 1px solid var(--color-surface-hover);
-    border-radius: var(--radius-card);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
-}
-
-/* Container */
-.container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
-
-/* Navigation */
-.navbar {
-    position: fixed;
-    top: 20px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 90%;
-    max-width: 1200px;
-    z-index: 1000;
-    padding: 15px 30px;
-}
-
-.navbar.scrolled {
-    background: var(--color-surface-hover);
-}
-
-.nav-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.nav-logo span {
-    font-size: 1.5rem;
-    font-weight: 700;
-    background: linear-gradient(45deg, var(--color-primary), var(--color-primary-light));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-}
-
-.nav-menu {
-    display: flex;
-    list-style: none;
-    gap: 2rem;
-}
-
-.nav-link {
-    color: var(--color-text);
-    text-decoration: none;
-    font-weight: 500;
-    transition: all 0.3s ease;
-    padding: 8px 16px;
-    border-radius: 8px;
-}
-
-.nav-link:hover {
-    background: var(--color-accent-bg-hover);
-    color: var(--color-primary);
-}
-
-.hamburger {
-    display: none;
-    flex-direction: column;
-    cursor: pointer;
-}
-
-.hamburger span {
-    width: 25px;
-    height: 3px;
-    background: var(--color-text);
-    margin: 3px 0;
-    transition: 0.3s;
-    border-radius: 3px;
-}
-
-/* Hero Section */
-.hero {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    padding: 100px 0 50px;
-}
-
-.hero-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
-    width: 100%;
-}
-
-.hero-content {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 4rem;
-    align-items: center;
-}
-
-.hero-title {
-    font-size: 3.5rem;
-    font-weight: 700;
-    line-height: 1.2;
-    margin-bottom: 1.5rem;
-    min-height: 8.4rem; /* Fixed height to prevent layout shift */
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-.gradient-text {
-    background: linear-gradient(45deg, var(--color-primary), var(--color-primary-light), var(--color-primary-highlight));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-}
-
-.hero-description {
-    font-size: 1.2rem;
-    color: var(--color-text-subtle);
-    margin-bottom: 2rem;
-    line-height: 1.6;
-}
-
-.hero-buttons {
-    display: flex;
-    gap: 1rem;
-    flex-wrap: wrap;
-}
-
-.btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 12px 24px;
-    border-radius: var(--radius-button);
-    text-decoration: none;
-    font-weight: 600;
-    transition: all 0.3s ease;
-    border: none;
-    cursor: pointer;
-    font-size: 1rem;
-    position: relative;
-    overflow: hidden;
-}
-
-.btn-primary {
-    background: linear-gradient(45deg, var(--color-primary), var(--color-primary-dark));
-    color: white;
-    box-shadow: 0 4px 15px var(--color-accent-shadow);
-}
-
-.btn-primary:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(30, 144, 255, 0.4);
-}
-
-.btn-secondary {
-    background: var(--color-surface-hover);
-    color: white;
-    border: 1px solid var(--color-surface-active);
-}
-
-.btn-secondary:hover {
-    background: var(--color-surface-active);
-    transform: translateY(-2px);
-}
-
-.hero-image {
-    display: flex;
-    justify-content: center;
-}
-
-.image-card {
-    padding: 0;
-    border-radius: var(--radius-card);
-    overflow: hidden;
-    max-width: 400px;
-    width: 100%;
-}
-
-.image-card img {
-    width: 100%;
-    height: auto;
-    border-radius: var(--radius-button);
-    object-fit: cover;
-    opacity: 1;
-    display: block;
-}
-
-/* Sections */
-section {
-    padding: 80px 0;
-}
-
-.section-header {
-    text-align: center;
-    margin-bottom: 4rem;
-}
-
-.section-title {
-    font-size: 2.5rem;
-    font-weight: 700;
-    margin-bottom: 1rem;
-}
-
-.section-subtitle {
-    font-size: 1.1rem;
-    color: var(--color-text-subtle);
-    max-width: 600px;
-    margin: 0 auto;
-}
-
-
-
-
-
-
-
-
-
-/* Experience Card Styles */
-.experience-card {
-    padding: 3rem;
-    margin-bottom: 2rem;
-}
-
-.experience-info {
-    display: flex;
-    align-items: flex-start;
-    gap: 2rem;
-}
-
-.experience-icon {
-    flex-shrink: 0;
-    width: 80px;
-    height: 80px;
-    background: linear-gradient(45deg, var(--color-primary), var(--color-primary-dark));
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 4px 15px var(--color-accent-shadow);
-}
-
-.experience-icon .icon {
-    font-size: 2rem;
-    color: white;
-}
-
-.experience-details h3 {
-    font-size: 1.8rem;
-    color: var(--color-primary);
-    margin-bottom: 0.5rem;
-    font-weight: 700;
-}
-
-.experience-details h4 {
-    font-size: 1.3rem;
-    color: var(--color-text);
-    margin-bottom: 0.3rem;
-    font-weight: 600;
-}
-
-.experience-location,
-.experience-years {
-    color: var(--color-text-subtle);
-    font-size: 1rem;
-    font-weight: 500;
-}
-
-.experience-description {
-    color: var(--color-text-muted);
-    line-height: 1.7;
-    font-size: 1rem;
-}
-
-/* Section-specific overrides */
-.experience-content {
-    max-width: 1000px;
-    margin: 0 auto;
-}
-
-
-.experience-location {
-    margin-bottom: 0.3rem;
-}
-
-.experience-years {
-    margin-bottom: 1.5rem;
-}
-
-
-.experience-description {
-    margin-bottom: 1.5rem;
-}
-
-.experience-description p {
-    margin-bottom: 0.8rem;
-}
-
-.experience-description strong {
-    color: var(--color-text);
-    font-weight: 600;
-}
-
-.experience-description ul {
-    margin: 0.5rem 0 1rem 1.5rem;
-    padding: 0;
-}
-
-.experience-description li {
-    margin-bottom: 0.5rem;
-    color: var(--color-text-muted);
-}
-
-.experience-tech {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-}
-
-.tech-tag {
-    background: var(--color-accent-bg-hover);
-    color: var(--color-primary);
-    padding: 0.3rem 0.8rem;
-    border-radius: var(--radius-card);
-    font-size: 0.8rem;
-    font-weight: 500;
-}
-
-/* Contact Section */
-.contact-info {
-    max-width: 600px;
-    margin: 0 auto;
-    padding: 3rem;
-    text-align: center;
-}
-
-.contact-info h3 {
-    font-size: 1.8rem;
-    margin-bottom: 1.5rem;
-    color: var(--color-primary);
-}
-
-.contact-info p {
-    color: var(--color-text-muted);
-    margin-bottom: 2rem;
-    line-height: 1.7;
-}
-
-.contact-links {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-}
-
-.contact-link {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    padding: 1rem;
-    background: var(--color-accent-bg);
-    border-radius: var(--radius-button);
-    color: var(--color-text);
-    text-decoration: none;
-    transition: all 0.3s ease;
-}
-
-.contact-link:hover {
-    background: var(--color-accent-bg-hover);
-    transform: translateX(5px);
-}
-
-.contact-link .icon {
-    color: var(--color-primary);
-    font-size: 1.2rem;
-    width: 20px;
-}
-
-/* Footer */
-.footer {
-    background: rgba(0, 0, 0, 0.5);
-    backdrop-filter: blur(var(--blur-glass));
-    border-top: 1px solid var(--color-surface-hover);
-    padding: 2rem 0;
-}
-
-.footer-content {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 1rem;
-}
-
-.footer-links {
-    display: flex;
-    gap: 2rem;
-}
-
-.footer-links a {
-    color: var(--color-text-subtle);
-    text-decoration: none;
-    transition: color 0.3s ease;
-}
-
-.footer-links a:hover {
-    color: var(--color-primary);
-}
-
-/* Responsive Design */
-@media (max-width: 768px) {
-    .nav-menu {
-        display: none;
-    }
-    
-    .hamburger {
-        display: flex;
-    }
-    
-    .hero-content {
-        grid-template-columns: 1fr;
-        text-align: center;
-    }
-    
-    .hero-title {
-        font-size: 2.5rem;
-        min-height: 6rem;
-    }
-    
-    .section-title {
-        font-size: 2rem;
-    }
-    
-    .contact-links {
-        align-items: stretch;
-    }
-    
-    .footer-content {
-        flex-direction: column;
-        text-align: center;
-        gap: 0.5rem;
-    }
-    
-    .footer-links {
-        flex-direction: column;
-        gap: 0.5rem;
-        font-size: 0.9rem;
-    }
-    
-    .footer {
-        padding: 1.5rem 0;
-    }
-    
-    .navbar {
-        width: 95%;
-        padding: 10px 20px;
-    }
-    
-    .contact-info {
-        padding: 2rem;
-    }
-    
-    .experience-info {
-        flex-direction: column;
-        gap: 1rem;
-        text-align: center;
-    }
-    
-    .experience-icon {
-        align-self: center;
-        width: 60px;
-        height: 60px;
-        margin-bottom: 0.5rem;
-    }
-    
-    .experience-icon .icon {
-        font-size: 1.5rem;
-    }
-    
-    .experience-card {
-        padding: 2rem 1.5rem;
-    }
-    
-    .experience-details h3 {
-        font-size: 1.5rem;
-        overflow-wrap: break-word;
-        hyphens: auto;
-    }
-    
-    .experience-details h4 {
-        font-size: 1.1rem;
-        overflow-wrap: break-word;
-        hyphens: auto;
-    }
-    
-    .experience-tech,
-    .tech-tag {
-        justify-content: center;
-    }
-}
-
-@media (max-width: 480px) {
-    .hero-title {
-        font-size: 2rem;
-        min-height: 4.8rem;
-    }
-    
-    .hero-description {
-        font-size: 1rem;
-    }
-    
-    .btn {
-        padding: 10px 20px;
-        font-size: 0.9rem;
-    }
-    
-    .hero-buttons {
-        flex-direction: column;
-        align-items: center;
-    }
-    
-    
-    .footer-content {
-        flex-direction: column;
-        text-align: center;
-        gap: 0.3rem;
-    }
-    
-    .footer-links {
-        flex-direction: column;
-        gap: 0.3rem;
-        font-size: 0.8rem;
-    }
-    
-    .footer {
-        padding: 1rem 0;
-    }
-    
-    .experience-card {
-        padding: 1rem 0.8rem;
-        margin: 0 0.3rem 1.5rem 0.3rem;
-        overflow: hidden;
-        overflow-wrap: break-word;
-        hyphens: auto;
-        max-width: 100%;
-        box-sizing: border-box;
-    }
-    
-    .experience-details {
-        overflow: hidden;
-    }
-    
-    .experience-details h3 {
-        font-size: 1.2rem;
-        line-height: 1.3;
-        margin-bottom: 0.8rem;
-        hyphens: none;
-        white-space: normal;
-    }
-    
-    .experience-details h4 {
-        font-size: 0.95rem;
-        line-height: 1.4;
-        margin-bottom: 0.5rem;
-    }
-    
-    .experience-location,
-    .experience-years {
-        font-size: 0.85rem;
-        line-height: 1.4;
-    }
-    
-    .experience-description {
-        font-size: 0.85rem;
-        line-height: 1.5;
-    }
-    
-    .experience-description ul {
-        margin-left: 0.8rem;
-        padding-right: 0.3rem;
-    }
-    
-    .experience-description li {
-        font-size: 0.8rem;
-        margin-bottom: 0.4rem;
-    }
-    
-    .experience-tech {
-        overflow: hidden;
-    }
-    
-    .tech-tag {
-        font-size: 0.65rem;
-        padding: 0.15rem 0.5rem;
-        max-width: 100%;
-        display: inline-block;
-    }
-    
-    .container {
-        padding: 0 10px;
-    }
-    
-    .section-header {
-        margin-bottom: 2rem;
-    }
-    
-    .section-title {
-        font-size: 1.8rem;
-    }
-}
-
-/* Scrollbar styling */
-::-webkit-scrollbar {
-    width: 8px;
-}
-
-::-webkit-scrollbar-track {
-    background: #1a1a1a;
-}
-
-::-webkit-scrollbar-thumb {
-    background: linear-gradient(45deg, var(--color-primary), var(--color-primary-dark));
-    border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-    background: linear-gradient(45deg, var(--color-primary-light), var(--color-primary));
-}
-
-/* Below-fold rendering optimization */
-.experience,
-.contact {
-    content-visibility: auto;
-    contain-intrinsic-size: auto 600px;
-}
-
-/* Ripple effect (extracted from JS) */
-.ripple {
-    position: absolute;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.3);
-    transform: scale(0);
-    animation: ripple-animation 0.6s linear;
-    pointer-events: none;
-}
-
-@keyframes ripple-animation {
-    to {
-        transform: scale(4);
-        opacity: 0;
-    }
-}
-
-/* Mobile menu active states (extracted from JS) */
-.nav-menu.active {
-    display: flex !important;
-    flex-direction: column;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    background: rgba(0, 0, 0, 0.9);
-    backdrop-filter: blur(var(--blur-glass));
-    border-radius: 0 0 var(--radius-card) var(--radius-card);
-    padding: 1rem;
-    gap: 1rem;
-}
-
-.hamburger.active span:nth-child(1) {
-    transform: rotate(-45deg) translate(-5px, 6px);
-}
-
-.hamburger.active span:nth-child(2) {
-    opacity: 0;
-}
-
-.hamburger.active span:nth-child(3) {
-    transform: rotate(45deg) translate(-5px, -6px);
-}
-    </style>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-      media="print"
-      onload="this.media='all'"
-    />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
-    
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/instrument-sans.woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="js/main.js"></script>
   </head>
   <body>
-    <a href="#home" class="skip-link">Skip to main content</a>
+    <a href="#experience" class="skip-link">Skip to experience</a>
 
-    <!-- Background Elements -->
-    <div class="background-gradient"></div>
-    <div class="floating-shapes">
-      <div class="shape shape-1"></div>
-      <div class="shape shape-2"></div>
-      <div class="shape shape-3"></div>
-      <div class="shape shape-4"></div>
-    </div>
+    <header id="home" class="hero">
+      <nav class="nav" aria-label="Main">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Project</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-    <!-- Navigation -->
-    <nav class="navbar glass">
-      <div class="nav-container">
-        <div class="nav-logo">
-          <span>Brandon Yue</span>
-        </div>
-        <ul class="nav-menu">
-          <li><a href="#home" class="nav-link">Home</a></li>
-
-          <li><a href="#experience" class="nav-link">Experience</a></li>
-
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-        <div class="hamburger" aria-label="Toggle navigation" aria-expanded="false" role="button" tabindex="0">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
+      <div class="nameplate">
+        <h1>Brandon Yue</h1>
+        <canvas aria-hidden="true"></canvas>
       </div>
-    </nav>
+
+      <div class="intro">
+        <p class="lede">I’m a software engineer with a background in security, performance and mobile.</p>
+        <p class="links">
+          <a href="mailto:brandonyue@alum.mit.edu">Email</a>
+          <a href="assets/Brandon_Yue_Resume.pdf">Resume</a>
+          <a href="https://www.linkedin.com/in/brandon-y-51365a14a/" rel="noopener noreferrer">LinkedIn</a>
+        </p>
+      </div>
+    </header>
 
     <main>
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-      <div class="hero-container">
-        <div class="hero-content">
-          <div class="hero-text">
-                    <h1 class="hero-title">
-                        <span class="gradient-text">Software Engineer</span> & Problem Solver
-                    </h1>
-            <p class="hero-description">
-              Passionate about creating innovative solutions to make a positive
-              impact on the world. Specializing in performance engineering,
-              security, and mobility.
-            </p>
-            <div class="hero-buttons">
-              <a href="#experience" class="btn btn-primary">View Experience</a>
-              <a
-                href="assets/Brandon_Yue_Resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-secondary"
-              >
-                <svg class="icon" aria-hidden="true" viewBox="0 0 512 512"><path d="M480 352h-133.5l-45.25 45.25C289.2 409.3 273.1 416 256 416s-33.16-6.656-45.25-18.75L165.5 352H32c-17.67 0-32 14.33-32 32v96c0 17.67 14.33 32 32 32h448c17.67 0 32-14.33 32-32v-96C512 366.3 497.7 352 480 352zM432 456c-13.2 0-24-10.8-24-24c0-13.2 10.8-24 24-24s24 10.8 24 24C456 445.2 445.2 456 432 456zM233.4 374.6C239.6 380.9 247.8 384 256 384s16.38-3.125 22.62-9.375l128-128c12.49-12.5 12.49-32.75 0-45.25c-12.5-12.5-32.76-12.5-45.25 0L288 274.8V32c0-17.67-14.33-32-32-32C238.3 0 224 14.33 224 32v242.8L150.6 201.4c-12.49-12.5-32.75-12.5-45.25 0c-12.49 12.5-12.49 32.75 0 45.25L233.4 374.6z"/></svg> Download Resume
-              </a>
-            </div>
-          </div>
-          <div class="hero-image">
-            <div class="image-card glass">
-              <picture>
-                <source
-                  type="image/webp"
-                  srcset="assets/images/Robotics_Picture-400w.webp 400w, assets/images/Robotics_Picture-530w.webp 530w"
-                  sizes="400px"
-                />
-                <img
-                  src="assets/images/Robotics_Picture-400w.jpeg"
-                  srcset="assets/images/Robotics_Picture-400w.jpeg 400w, assets/images/Robotics_Picture-530w.jpeg 530w"
-                  sizes="400px"
-                  alt="Brandon Yue - Robotics Project"
-                  width="400"
-                  height="402"
-                  fetchpriority="high"
-                />
-              </picture>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Professional Experience</h2>
-          <p class="section-subtitle">
-            My journey in software engineering and technology
-          </p>
-        </div>
-        <div class="experience-content">
-          <article class="experience-card glass">
-            <div class="experience-info">
-              <div class="experience-icon">
-                <svg class="icon" aria-hidden="true" viewBox="0 0 448 512"><path d="M0 32h214.6v214.6H0V32zm233.4 0H448v214.6H233.4V32zM0 265.4h214.6V480H0V265.4zm233.4 0H448V480H233.4V265.4z"/></svg>
-              </div>
-              <div class="experience-details">
-                <h3>Microsoft – Intune Android Mobility</h3>
-                <h4>Software Engineer</h4>
-                <p class="experience-location">Cambridge, MA</p>
-                <p class="experience-years">
-                  <time datetime="2023-07">July 2023</time> – Present (Previous Intern: <time datetime="2020-06">June 2020</time> – <time datetime="2022-08">August 2022</time>)
-                </p>
-                <div class="experience-description">
-                  <p>
-                    <strong>Android Application Policy Management:</strong>
-                  </p>
-                  <ul>
-                    <li>
-                      Developing custom solution for secure, performant managed
-                      application delivery to millions of Android devices across
-                      all three Intune Android clients
-                    </li>
-                    <li>
-                      Maintain Microsoft SLAs for CRIs involving clients and
-                      application/policy delivery
-                    </li>
-                    <li>
-                      Collaborating with Google and several internal partners to
-                      ensure timely delivery of critical features.
-                    </li>
-                  </ul>
-                  <p><strong>Android Management Agent Security:</strong></p>
-                  <ul>
-                    <li>
-                      Aligned and improved root detection capabilities and other
-                      defenses for management agents across every Intune Android
-                      enrolled device.
-                    </li>
-                    <li>
-                      Implemented critical response to wide-scale cyber attacks
-                      in July 2023 and January 2024 for my org.
-                    </li>
-                  </ul>
-                </div>
-                <div class="experience-tech">
-                  <span class="tech-tag">Kotlin</span>
-                  <span class="tech-tag">Android</span>
-                  <span class="tech-tag">Security</span>
-                  <span class="tech-tag">Infrastructure</span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <article class="experience-card glass">
-            <div class="experience-info">
-              <div class="experience-icon">
-                <svg class="icon" aria-hidden="true" viewBox="0 0 512 512"><path d="M243.4 2.587C251.4-.8625 260.6-.8625 268.6 2.587L492.6 98.59C506.6 104.6 514.4 119.6 511.3 134.4C508.3 149.3 495.2 159.1 479.1 160V168C479.1 181.3 469.3 192 455.1 192H55.1C42.74 192 31.1 181.3 31.1 168V160C16.81 159.1 3.708 149.3 .6528 134.4C-2.402 119.6 5.429 104.6 19.39 98.59L243.4 2.587zM256 128C273.7 128 288 113.7 288 96C288 78.33 273.7 64 256 64C238.3 64 224 78.33 224 96C224 113.7 238.3 128 256 128zM127.1 416H167.1V224H231.1V416H280V224H344V416H384V224H448V420.3C448.6 420.6 449.2 420.1 449.8 421.4L497.8 453.4C509.5 461.2 514.7 475.8 510.6 489.3C506.5 502.8 494.1 512 480 512H31.1C17.9 512 5.458 502.8 1.372 489.3C-2.715 475.8 2.515 461.2 14.25 453.4L62.25 421.4C62.82 420.1 63.41 420.6 63.1 420.3V224H127.1V416z"/></svg>
-              </div>
-              <div class="experience-details">
-                <h3>Massachusetts Institute of Technology</h3>
-                <h4>Graduate Researcher, Teaching Assistant</h4>
-                <p class="experience-location">Cambridge, MA</p>
-                <p class="experience-years"><time datetime="2022-02">February 2022</time> – <time datetime="2023-05">May 2023</time></p>
-                <div class="experience-description">
-                  <p><strong>Graduate Researcher:</strong></p>
-                  <ul>
-                    <li>
-                      Investigated solutions to out-of-memory problems faced by
-                      ML algorithms using extremely large datasets under
-                      Professor Arvind
-                    </li>
-                  </ul>
-                  <p>
-                    <strong
-                      >Teaching Assistant – Constructive Computer
-                      Architecture:</strong
-                    >
-                  </p>
-                  <ul>
-                    <li>
-                      Taught computer architecture to a cohort of 30 students
-                      under Professor Arvind
-                    </li>
-                  </ul>
-                  <p>
-                    <strong
-                      >Head Teaching Assistant – Principles and Practices of
-                      Assistive Technology:</strong
-                    >
-                  </p>
-                  <ul>
-                    <li>
-                      Worked closely with Dr. Kyle Keane to revamp curriculum
-                      (last taught in 2019)
-                    </li>
-                    <li>
-                      20 students, 6 final projects in the hands of real clients
-                    </li>
-                    <li>Recorded for the online learning platform MITx</li>
-                  </ul>
-                </div>
-                <div class="experience-tech">
-                  <span class="tech-tag">Neural Networks</span>
-                  <span class="tech-tag">C++</span>
-                  <span class="tech-tag">Operating Systems</span>
-                  <span class="tech-tag">Python</span>
-                </div>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Get In Touch</h2>
-          <p class="section-subtitle">
-            Let's discuss opportunities and collaborations
-          </p>
-        </div>
-        <div class="contact-content">
-          <div class="contact-info glass">
-            <h3>Let's Connect</h3>
+      <section id="experience" class="band" aria-label="Experience">
+        <article>
+          <header class="role">
+            <h2>Microsoft</h2>
             <p>
-              I'm always interested in hearing about new opportunities, exciting
-              projects, and innovative ideas. Feel free to reach out!
+              <strong>Software Engineer, Intune Android Mobility</strong><br />
+              <time datetime="2023-07">July 2023</time> to <time datetime="2026-12">December 2026</time>, <span class="keep">Cambridge, MA</span><br />
+              Intern from <time datetime="2020-06">June 2020</time> to <time datetime="2022-08">August 2022</time>
             </p>
-            <div class="contact-links">
-              <a href="mailto:brandonyue@alum.mit.edu" class="contact-link">
-                <svg class="icon" aria-hidden="true" viewBox="0 0 512 512"><path d="M256 352c-16.53 0-33.06-5.422-47.16-16.41L0 173.2V400C0 426.5 21.49 448 48 448h416c26.51 0 48-21.49 48-48V173.2l-208.8 162.5C289.1 346.6 272.5 352 256 352zM16.29 145.3l212.2 165.1c16.19 12.6 38.87 12.6 55.06 0l212.2-165.1C505.1 137.3 512 125 512 112C512 85.49 490.5 64 464 64h-416C21.49 64 0 85.49 0 112C0 125 6.01 137.3 16.29 145.3z"/></svg>
-                <span>brandonyue@alum.mit.edu</span>
-              </a>
-              <a
-                href="https://www.linkedin.com/in/brandon-y-51365a14a/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="contact-link"
-              >
-                <svg class="icon" aria-hidden="true" viewBox="0 0 448 512"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg>
-                <span>LinkedIn</span>
-              </a>
-              <a
-                href="https://github.com/bryue"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="contact-link"
-              >
-                <svg class="icon" aria-hidden="true" viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>
-                <span>GitHub</span>
-              </a>
-            </div>
+          </header>
+          <ul class="facts">
+            <li>
+              <svg class="figure" viewBox="0 0 200 60" width="200" height="60" role="img" aria-label="Three blocks of dots, two of them filled in"><rect class="t" x="0" y="0" width="60" height="60"/><rect class="t" x="70" y="0" width="60" height="60"/><path class="v" d="M1.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0"/><path d="M141.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0"/></svg>
+              <p><strong>Hardened two of the three Android management agents.</strong> Better root detection and other defenses, on tens of millions of devices.</p>
+            </li>
+            <li>
+              <svg class="figure" viewBox="0 0 200 33" width="200" height="33" role="img" aria-label="Seven months from July 2023 to January 2024, with the first and last filled in"><rect class="t" x="0" y="0" width="20" height="20"/><rect class="t" x="180" y="0" width="20" height="20"/><path class="v" d="M1.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0"/><path d="M31.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0"/><text x="0" y="31">Jul 2023</text><text x="200" y="31" text-anchor="end">Jan 2024</text></svg>
+              <p><strong>Responded to two <span class="keep">wide-scale</span> cyber attacks.</strong> I implemented my org’s critical response in July 2023 and again in January 2024.</p>
+            </li>
+            <li>
+              <svg class="figure" viewBox="0 0 200 30" width="200" height="30" role="img" aria-label="Four blocks of dots and a fifth that is filled in"><rect class="t" x="160" y="0" width="30" height="30"/><path d="M1.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0"/><path class="v" d="M161.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0"/></svg>
+              <p><strong>Built secure app delivery with four partner teams and Google.</strong> It gets company-managed apps and policies onto Android devices.</p>
+            </li>
+            <li>
+              <svg class="figure" viewBox="0 0 200 60" width="200" height="60" role="img" aria-label="Five columns of dots standing on one shared base"><rect class="t" x="0" y="40" width="190" height="20"/><path d="M1.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0"/><path class="v" d="M1.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0"/></svg>
+              <p><strong>Put shared code under five large products.</strong> As an intern I built the infrastructure that cut duplicate code across the Intune Android org.</p>
+            </li>
+          </ul>
+        </article>
+
+        <article>
+          <header class="role">
+            <h2>MIT</h2>
+            <p>
+              <strong>Graduate Researcher and Teaching Assistant</strong><br />
+              <time datetime="2022-02">February 2022</time> to <time datetime="2023-05">May 2023</time>, <span class="keep">Cambridge, MA</span>
+            </p>
+          </header>
+          <ul class="facts">
+            <li>
+              <svg class="figure" viewBox="0 0 200 50" width="200" height="50" role="img" aria-label="Twenty dots above six filled squares"><rect class="t" x="0.0" y="30" width="20" height="20"/><rect class="t" x="36.0" y="30" width="20" height="20"/><rect class="t" x="72.0" y="30" width="20" height="20"/><rect class="t" x="108.0" y="30" width="20" height="20"/><rect class="t" x="144.0" y="30" width="20" height="20"/><rect class="t" x="180.0" y="30" width="20" height="20"/><path d="M1.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0"/></svg>
+              <p><strong>20 students, 6 final projects, real clients.</strong> As head TA I worked with Dr. Kyle Keane to revamp Principles and Practices of Assistive Technology, which was recorded for MITx.</p>
+            </li>
+            <li>
+              <svg class="figure" viewBox="0 0 200 30" width="200" height="30" role="img" aria-label="Thirty dots"><path d="M1.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0"/></svg>
+              <p><strong>Taught computer architecture to 30 students.</strong> I was a TA for Constructive Computer Architecture under Professor Arvind.</p>
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="projects" class="band projects" aria-label="Project">
+        <article>
+          <header class="role">
+            <h2>Pigeon File System</h2>
+            <p>
+              <strong>A distributed file system built for consistency and reliability</strong><br />
+              With Jay Lang and Timmy Xiao, <time datetime="2021-02">February</time> to <time datetime="2021-05">May 2021</time><br />
+              <a href="https://github.com/jaytlang/pp2" rel="noopener noreferrer">Code and write-up</a>
+            </p>
+          </header>
+          <ul class="facts">
+            <li>
+              <svg class="figure" viewBox="0 0 200 60" width="200" height="60" role="img" aria-label="The same pattern of dots copied three times"><rect class="t" x="0" y="0" width="60" height="60"/><path class="v" d="M1.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0"/><path d="M71.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 55a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0"/></svg>
+              <p><strong>Every block lives in a Raft key/value store.</strong> Files are split into 4 KB blocks, and Raft keeps the copies on each server consistent.</p>
+            </li>
+            <li>
+              <svg class="figure" viewBox="0 0 200 50" width="200" height="50" role="img" aria-label="One hundred dots on a single filled block"><rect class="t" x="0" y="0" width="200" height="50"/><path class="v" d="M1.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 25a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 35a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M21.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M31.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M41.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M51.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M61.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M71.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M81.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M91.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M101.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M111.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M121.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M131.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M141.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M151.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M161.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M171.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 45a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0"/></svg>
+              <p><strong>Up to 100 blocks commit as one write.</strong> A journal makes each write atomic, and replays it after a crash in the middle of a commit.</p>
+            </li>
+            <li>
+              <svg class="figure" viewBox="0 0 200 20" width="200" height="20" role="img" aria-label="Five filled squares, then one that is free"><rect class="t" x="0.0" y="0" width="20" height="20"/><rect class="t" x="36.0" y="0" width="20" height="20"/><rect class="t" x="72.0" y="0" width="20" height="20"/><rect class="t" x="108.0" y="0" width="20" height="20"/><rect class="t" x="144.0" y="0" width="20" height="20"/><path class="v" d="M1.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M1.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M11.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M37.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M37.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M47.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M47.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M73.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M73.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M83.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M83.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M109.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M109.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M119.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M119.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M145.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M145.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M155.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M155.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0"/><path d="M181.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M181.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0M191.7 15a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0"/></svg>
+              <p><strong>Locks expire after five seconds.</strong> If a client goes away while it holds a block, another client can claim it.</p>
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="education" class="band education">
+        <h2>Education</h2>
+        <div class="columns">
+          <div>
+            <h3>Massachusetts Institute of Technology</h3>
+            <dl>
+              <dt>Master of Engineering, 2023</dt>
+              <dd>Electrical Engineering and Computer Science, concentration in Computer Systems</dd>
+              <dt>Bachelor of Science, 2022</dt>
+              <dd>Electrical Engineering and Computer Science, concentration in Philosophy</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>What I use</h3>
+            <dl>
+              <dt>Languages</dt>
+              <dd>Kotlin, Python, C++, Go, SQL and Kusto, Bash and PowerShell</dd>
+              <dt>Technologies</dt>
+              <dd>Android, PyTorch, OpenCV, React</dd>
+              <dt>Spoken languages</dt>
+              <dd>Spanish and Japanese</dd>
+            </dl>
           </div>
         </div>
-      </div>
-    </section>
-
+      </section>
     </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="container">
-        <div class="footer-content">
-          <p>&copy; 2026 Brandon Yue. All rights reserved.</p>
-          <div class="footer-links">
-            <a href="assets/Brandon_Yue_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
-
-            <a href="#experience">Experience</a>
-
-            <a href="#contact">Contact</a>
-          </div>
-        </div>
+    <footer id="contact" class="contact">
+      <div class="contact-text">
+        <h2>Say hello</h2>
+        <p>I’m always interested in hearing about new projects and ideas.</p>
+        <p class="email"><a href="mailto:brandonyue@alum.mit.edu">brandonyue@<wbr />alum.mit.edu</a></p>
+        <p class="links">
+          <a href="https://www.linkedin.com/in/brandon-y-51365a14a/" rel="noopener noreferrer">LinkedIn</a>
+          <a href="assets/Brandon_Yue_Resume.pdf">Resume</a>
+        </p>
+        <p class="small">&copy; 2027 Brandon Yue. All rights reserved.</p>
       </div>
+      <picture>
+        <source type="image/webp" srcset="assets/images/Robotics_Picture-400w.webp 400w, assets/images/Robotics_Picture-530w.webp 530w, assets/images/Robotics_Picture-800w.webp 800w" sizes="(max-width: 760px) 100vw, 40vw" />
+        <img src="assets/images/Robotics_Picture-800w.jpeg" width="800" height="804" loading="lazy" alt="Brandon giving two thumbs up next to a robot built from perforated plastic plates, at a robotics event" />
+      </picture>
     </footer>
-
-    <script type="module" src="js/main.js"></script>
   </body>
 </html>
