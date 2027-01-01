@@ -11,6 +11,8 @@ The whole site is drawn from one dot grid.
 - **Hero:** the name is a grid of dots, and each dot stands for a number. One tile is open and shows its numbers. Hovering or tapping opens another tile. Nothing on the page explains this, it's there to be found.
 - **Figures:** every figure is a small dot grid that counts something real from the resume or the project (two of three agents, five products on one base, 100 blocks in one write). Orange marks the part the sentence is about.
 
+- **Blank heading:** the first experience entry has an empty strip of dots where its name would be. The marker can be moved, and there is nothing under it. It doesn't encode anything, so keep the dots even. The marker isn't orange or square on purpose.
+
 Don't add decorative figures. If a fact has nothing to count, leave the figure out.
 
 ## Files

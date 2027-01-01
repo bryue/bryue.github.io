@@ -1,9 +1,25 @@
 // Opens the tile under the pointer. The page is complete without this script:
 // build.mjs has already drawn the name with its resting tile.
-import { SHAPES, TILE, REST, buildCells, tilesAcross, tileText } from './grid.js';
+import { BLANK, SHAPES, TILE, REST, buildCells, tilesAcross, tileText } from './grid.js';
 
 const SWEEP_STEP = 350;
 let sweep;
+
+// Calls open with the column and row of the tile under the pointer.
+function follow(area, across, down, open) {
+    function openAt(event) {
+        const box = area.getBoundingClientRect();
+        const x = Math.floor(((event.clientX - box.left) / box.width) * across);
+        const y = Math.floor(((event.clientY - box.top) / box.height) * down);
+        if (x >= 0 && y >= 0 && x < across && y < down) open(x, y);
+    }
+    area.addEventListener('pointermove', openAt);
+    area.addEventListener('pointerdown', openAt);
+}
+
+const moveTile = (tile, column, row) => {
+    tile.style.transform = `translate(${column * 100}%,${row * 100}%)`;
+};
 
 function connect(name) {
     const shape = SHAPES[name.dataset.shape];
@@ -11,7 +27,6 @@ function connect(name) {
     const tiles = [...name.querySelectorAll('.tile')];
     const texts = tiles.map((tile) => tile.querySelectorAll('text'));
     const across = tilesAcross(shape);
-    const down = shape.rows / TILE;
     let cells;
     let current = across + REST;
 
@@ -20,7 +35,7 @@ function connect(name) {
         current = index;
         cells ??= buildCells(shape);
         const { column, row, parts } = tileText(cells, shape, index);
-        tiles[0].style.transform = `translate(${column * 100}%,${row * 100}%)`;
+        moveTile(tiles[0], column, row);
         parts.forEach(({ x, y, text }, i) => {
             for (const pair of texts) {
                 pair[i].setAttribute('x', x.join(' '));
@@ -30,19 +45,12 @@ function connect(name) {
         });
     }
 
-    function openAt(event) {
+    follow(name, across, shape.rows / TILE, (x, y) => {
         clearInterval(sweep);
-        const box = name.getBoundingClientRect();
-        const x = Math.floor(((event.clientX - box.left) / box.width) * across);
-        const y = Math.floor(((event.clientY - box.top) / box.height) * down);
-        if (x < 0 || y < 0 || x >= across || y >= down) return;
         // The larger copy isn't itself a tile.
         if (shape.inset && x * TILE >= shape.inset[0] - TILE && y * TILE >= shape.inset[1] - TILE) return;
         open(y * across + x);
-    }
-
-    name.addEventListener('pointermove', openAt);
-    name.addEventListener('pointerdown', openAt);
+    });
 
     // One short pass along the middle of the name, then it rests.
     return () => {
@@ -61,4 +69,9 @@ for (const name of document.querySelectorAll('.dots')) {
     const start = connect(name);
     const visible = name.getClientRects().length > 0;
     if (visible && !matchMedia('(prefers-reduced-motion: reduce)').matches) start();
+}
+
+for (const blank of document.querySelectorAll('.blank')) {
+    const marker = blank.querySelector('.marker');
+    follow(blank, BLANK.cols / BLANK.marker, 1, (column) => moveTile(marker, column, 0));
 }

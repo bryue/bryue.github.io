@@ -16,6 +16,10 @@ const TALL = { cols: 64, rows: 40, words: [['BRANDON', 2, 2], ['YUE', 2, 21]], i
 
 export const SHAPES = { wide: WIDE, tall: TALL };
 
+// An empty strip for a heading that isn't written yet, with a tall marker as
+// wide as `marker` cells.
+export const BLANK = { cols: 48, rows: 8, marker: 4 };
+
 // Each glyph is 7 cells wide and 16 tall, as [row pattern, repeat count].
 const GLYPHS = {
     B: [['######.', 2], ['##...##', 5], ['######.', 2], ['##...##', 5], ['######.', 2]],
