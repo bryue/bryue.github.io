@@ -1,9 +1,42 @@
+/* build.mjs puts this file into index.html, so paths start at the site's root.
+   Headings use the condensed file and everything else the normal one. */
 @font-face {
     font-family: 'Instrument Sans';
     src: url('assets/fonts/instrument-sans.woff2') format('woff2');
-    font-weight: 400 700;
-    font-stretch: 75% 100%;
+    font-weight: 400 600;
+    font-stretch: 100%;
     font-display: swap;
+}
+
+@font-face {
+    font-family: 'Instrument Sans';
+    src: url('assets/fonts/instrument-sans-condensed.woff2') format('woff2');
+    font-weight: 600;
+    font-stretch: 85%;
+    font-display: swap;
+}
+
+/* Arial at the width of each style above, so lines don't move when the fonts arrive. */
+@font-face {
+    font-family: 'Stand-in';
+    src: local('Arial'), local('ArialMT'), local('Liberation Sans');
+    font-weight: 400;
+    size-adjust: 102%;
+}
+
+@font-face {
+    font-family: 'Stand-in';
+    src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold');
+    font-weight: 600;
+    size-adjust: 98%;
+}
+
+@font-face {
+    font-family: 'Stand-in';
+    src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold');
+    font-weight: 600;
+    font-stretch: 85%;
+    size-adjust: 83%;
 }
 
 /* Design tokens */
@@ -70,7 +103,7 @@ dd {
 body {
     background: var(--bg);
     color: var(--text);
-    font: 400 1.125rem/1.5 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif;
+    font: 400 1.125rem/1.5 'Instrument Sans', 'Stand-in', 'Helvetica Neue', Arial, sans-serif;
     -webkit-text-size-adjust: 100%;
 }
 
@@ -78,6 +111,7 @@ h2,
 h3,
 .lede,
 .email {
+    overflow-wrap: anywhere;
     font-weight: 600;
     font-stretch: 85%;
     line-height: 1.05;
@@ -133,6 +167,15 @@ a:hover {
     white-space: nowrap;
 }
 
+/* Dots: every row is one dashed line, see src/drawings.mjs. */
+path {
+    fill: none;
+    stroke: var(--dot);
+    stroke-width: 6.6;
+    stroke-linecap: round;
+    stroke-dasharray: 0 10;
+}
+
 /* Hero */
 .hero {
     background: var(--field);
@@ -157,31 +200,69 @@ a:hover {
     text-decoration: underline;
 }
 
-/* The box keeps the grid's proportions (96 x 24 cells), so nothing shifts when it draws. */
-.nameplate {
-    position: relative;
-    aspect-ratio: 96 / 24;
+/* The drawn name stands in for the heading, which stays for screen readers. */
+h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
 }
 
-.nameplate canvas {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
+.dots {
+    position: relative;
     touch-action: pan-y;
     cursor: crosshair;
+    user-select: none;
+    -webkit-user-select: none;
 }
 
-/* Without JavaScript the name shows as plain large type. */
-.nameplate h1 {
-    padding-inline: var(--gutter);
-    font-size: 15vw;
-    font-stretch: 85%;
-    line-height: 1;
+.tall {
+    display: none;
 }
 
-.nameplate.is-drawn h1 {
-    opacity: 0;
+.dots svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.dots path {
+    stroke: var(--dots-letter);
+    stroke-width: 8.6;
+}
+
+.dots .stray {
+    stroke: var(--dots-stray);
+    stroke-width: 3.6;
+}
+
+/* A tile is 8 cells wide. Moving it only changes its transform. */
+.dots .tile {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: calc(100% * 8 / 96);
+    contain: strict;
+    aspect-ratio: 1;
+    background: var(--dots-tile);
+    will-change: transform;
+}
+
+.dots.tall .tile {
+    width: calc(100% * 8 / 64);
+}
+
+.tile text {
+    fill: var(--dots-value);
+    font-size: 18.4px;
+    font-weight: 600;
+    text-anchor: middle;
+}
+
+.tile .aside {
+    fill: var(--dots-value-stray);
 }
 
 .intro {
@@ -227,15 +308,14 @@ a:hover {
     max-width: 100%;
     height: auto;
     overflow: visible;
-    fill: var(--dot);
 }
 
-.figure .t {
+.figure rect {
     fill: var(--tile);
 }
 
-.figure .v {
-    fill: var(--on-tile);
+.figure .on {
+    stroke: var(--on-tile);
 }
 
 .figure text {
@@ -355,14 +435,14 @@ dd {
     object-fit: cover;
 }
 
-/* Phones and small tablets. The same 760px decides the two-line name in js/dots.js. */
+/* Phones and small tablets, where the name takes two lines. */
 @media (max-width: 760px) {
-    .nameplate {
-        aspect-ratio: 64 / 40;
+    .wide {
+        display: none;
     }
 
-    .nameplate h1 {
-        font-size: 25vw;
+    .tall {
+        display: block;
     }
 
     .intro,
@@ -380,13 +460,8 @@ dd {
 }
 
 @media print {
-    .nameplate canvas,
     .nav,
     .contact picture {
         display: none;
-    }
-
-    .nameplate.is-drawn h1 {
-        opacity: 1;
     }
 }

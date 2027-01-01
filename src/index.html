@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ff5a24" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#16120f" media="(prefers-color-scheme: dark)" />
+    <title>Brandon Yue - Software Engineer</title>
+    <meta name="description" content="Brandon Yue is a software engineer with a background in mobile security, performance and computer systems. MIT graduate with experience at Microsoft." />
+    <link rel="canonical" href="https://www.brandonyue.com/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta property="og:title" content="Brandon Yue - Software Engineer" />
+    <meta property="og:description" content="Mobile security, performance and computer systems. MIT graduate with experience at Microsoft." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.brandonyue.com/" />
+    <meta property="og:image" content="https://www.brandonyue.com/assets/images/link-preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The name Brandon Yue drawn in dots" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Brandon Yue",
+        "url": "https://www.brandonyue.com",
+        "jobTitle": "Software Engineer",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Massachusetts Institute of Technology"
+        },
+        "knowsAbout": ["Performance Engineering", "Security", "Android", "Kotlin", "Python", "C++"],
+        "sameAs": [
+          "https://www.linkedin.com/in/brandon-y-51365a14a/"
+        ]
+      }
+    </script>
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/instrument-sans-condensed.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/instrument-sans.woff2" crossorigin />
+    <style>{{style}}</style>
+    <link rel="modulepreload" href="js/grid.js" />
+    <script type="module" src="js/tiles.js"></script>
+  </head>
+  <body>
+    <a href="#experience" class="skip-link">Skip to experience</a>
+
+    <header id="home" class="hero">
+      <nav class="nav" aria-label="Main">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Project</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <h1>Brandon Yue</h1>
+      {{wide}}
+      {{tall}}
+
+      <div class="intro">
+        <p class="lede">I’m a software engineer with a background in security, performance and mobile.</p>
+        <p class="links">
+          <a href="mailto:brandonyue@alum.mit.edu">Email</a>
+          <a href="assets/Brandon_Yue_Resume.pdf">Resume</a>
+          <a href="https://www.linkedin.com/in/brandon-y-51365a14a/" rel="noopener noreferrer">LinkedIn</a>
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section id="experience" class="band" aria-label="Experience">
+        <article>
+          <header class="role">
+            <h2>Microsoft</h2>
+            <p>
+              <strong>Software Engineer, Intune Android Mobility</strong><br />
+              <time datetime="2023-07">July 2023</time> to <time datetime="2026-12">December 2026</time>, <span class="keep">Cambridge, MA</span><br />
+              Intern from <time datetime="2020-06">June 2020</time> to <time datetime="2022-08">August 2022</time>
+            </p>
+          </header>
+          <ul class="facts">
+            <li>
+              {{agents}}
+              <p><strong>Hardened two of the three Android management agents.</strong> Better root detection and other defenses, on tens of millions of devices.</p>
+            </li>
+            <li>
+              {{months}}
+              <p><strong>Responded to two <span class="keep">wide-scale</span> cyber attacks.</strong> I implemented my org’s critical response in July 2023 and again in January 2024.</p>
+            </li>
+            <li>
+              {{partners}}
+              <p><strong>Built secure app delivery with four partner teams and Google.</strong> It gets company-managed apps and policies onto Android devices.</p>
+            </li>
+            <li>
+              {{shared}}
+              <p><strong>Put shared code under five large products.</strong> As an intern I built the infrastructure that cut duplicate code across the Intune Android org.</p>
+            </li>
+          </ul>
+        </article>
+
+        <article>
+          <header class="role">
+            <h2>MIT</h2>
+            <p>
+              <strong>Graduate Researcher and Teaching Assistant</strong><br />
+              <time datetime="2022-02">February 2022</time> to <time datetime="2023-05">May 2023</time>, <span class="keep">Cambridge, MA</span>
+            </p>
+          </header>
+          <ul class="facts">
+            <li>
+              {{ppat}}
+              <p><strong>20 students, 6 final projects, real clients.</strong> As head TA I worked with Dr. Kyle Keane to revamp Principles and Practices of Assistive Technology, which was recorded for MITx.</p>
+            </li>
+            <li>
+              {{class}}
+              <p><strong>Taught computer architecture to 30 students.</strong> I was a TA for Constructive Computer Architecture under Professor Arvind.</p>
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="projects" class="band projects" aria-label="Project">
+        <article>
+          <header class="role">
+            <h2>Pigeon File System</h2>
+            <p>
+              <strong>A distributed file system built for consistency and reliability</strong><br />
+              With Jay Lang and Timmy Xiao, <time datetime="2021-02">February</time> to <time datetime="2021-05">May 2021</time><br />
+              <a href="https://github.com/jaytlang/pp2" rel="noopener noreferrer">Code and write-up</a>
+            </p>
+          </header>
+          <ul class="facts">
+            <li>
+              {{raft}}
+              <p><strong>Every block lives in a Raft key/value store.</strong> Files are split into 4 KB blocks, and Raft keeps the copies on each server consistent.</p>
+            </li>
+            <li>
+              {{journal}}
+              <p><strong>Up to 100 blocks commit as one write.</strong> A journal makes each write atomic, and replays it after a crash in the middle of a commit.</p>
+            </li>
+            <li>
+              {{locks}}
+              <p><strong>Locks expire after five seconds.</strong> If a client goes away while it holds a block, another client can claim it.</p>
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="education" class="band education">
+        <h2>Education</h2>
+        <div class="columns">
+          <div>
+            <h3>Massachusetts Institute of Technology</h3>
+            <dl>
+              <dt>Master of Engineering, 2023</dt>
+              <dd>Electrical Engineering and Computer Science, concentration in Computer Systems</dd>
+              <dt>Bachelor of Science, 2022</dt>
+              <dd>Electrical Engineering and Computer Science, concentration in Philosophy</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>What I use</h3>
+            <dl>
+              <dt>Languages</dt>
+              <dd>Kotlin, Python, C++, Go, SQL and Kusto, Bash and PowerShell</dd>
+              <dt>Technologies</dt>
+              <dd>Android, PyTorch, OpenCV, React</dd>
+              <dt>Spoken languages</dt>
+              <dd>Spanish and Japanese</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="contact">
+      <div class="contact-text">
+        <h2>Say hello</h2>
+        <p>I’m always interested in hearing about new projects and ideas.</p>
+        <p class="email"><a href="mailto:brandonyue@alum.mit.edu">brandonyue@<wbr />alum.mit.edu</a></p>
+        <p class="links">
+          <a href="https://www.linkedin.com/in/brandon-y-51365a14a/" rel="noopener noreferrer">LinkedIn</a>
+          <a href="assets/Brandon_Yue_Resume.pdf">Resume</a>
+        </p>
+        <p class="small">&copy; 2027 Brandon Yue. All rights reserved.</p>
+      </div>
+      <picture>
+        <source type="image/avif" srcset="assets/images/Robotics_Picture-400w.avif 400w, assets/images/Robotics_Picture-530w.avif 530w, assets/images/Robotics_Picture-800w.avif 800w" sizes="(max-width: 760px) 100vw, 40vw" />
+        <source type="image/webp" srcset="assets/images/Robotics_Picture-400w.webp 400w, assets/images/Robotics_Picture-530w.webp 530w, assets/images/Robotics_Picture-800w.webp 800w" sizes="(max-width: 760px) 100vw, 40vw" />
+        <img src="assets/images/Robotics_Picture-800w.jpeg" width="800" height="804" loading="lazy" decoding="async" alt="Brandon giving two thumbs up next to a robot built from perforated plastic plates, at a robotics event" />
+      </picture>
+    </footer>
+  </body>
+</html>
