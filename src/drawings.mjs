@@ -1,5 +1,5 @@
 // Draws every dot on the site as SVG: the name and the figures.
-import { CELL, TILE, REST, SHAPES, buildCells, isLetter, tilesAcross, tileText } from '../js/grid.js';
+import { BLANK, CELL, TILE, REST, SHAPES, buildCells, isLetter, tilesAcross, tileText } from '../js/grid.js';
 
 // Size of a cell in the name and the figures, in SVG units.
 const UNIT = 10;
@@ -62,6 +62,16 @@ function name(key) {
         + `${inset}</div>`;
 }
 
+// --- The blank heading ---
+
+// The same small dot everywhere, and a marker where writing would start. There is
+// nothing to find in it.
+function blank() {
+    const svg = (cols, name) =>
+        `<svg${name ? ` class="${name}"` : ''} viewBox="0 0 ${cols * UNIT} ${BLANK.rows * UNIT}">${path(block(0, 0, cols, BLANK.rows))}</svg>`;
+    return `<div class="blank" aria-hidden="true">${svg(BLANK.cols)}${svg(BLANK.marker, 'marker')}</div>`;
+}
+
 // --- The figures ---
 
 // `on` are the dots that sit on an orange tile, `off` the others.
@@ -80,6 +90,7 @@ const stored = (left) => STORED.flatMap((row, y) => [...row].flatMap((c, x) => (
 export const drawings = {
     wide: name('wide'),
     tall: name('tall'),
+    blank: blank(),
 
     agents: figure('Three blocks of dots, two of them filled in', [20, 6], {
         tiles: [[0, 0, 6, 6], [7, 0, 6, 6]],

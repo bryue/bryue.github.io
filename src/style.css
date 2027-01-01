@@ -200,8 +200,9 @@ path {
     text-decoration: underline;
 }
 
-/* The drawn name stands in for the heading, which stays for screen readers. */
-h1 {
+/* A drawing stands in for these headings, which stay for screen readers. */
+h1,
+.unseen {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -210,7 +211,8 @@ h1 {
     white-space: nowrap;
 }
 
-.dots {
+.dots,
+.blank {
     position: relative;
     touch-action: pan-y;
     cursor: crosshair;
@@ -222,7 +224,8 @@ h1 {
     display: none;
 }
 
-.dots svg {
+.dots svg,
+.blank svg {
     display: block;
     width: 100%;
     height: auto;
@@ -263,6 +266,25 @@ h1 {
 
 .tile .aside {
     fill: var(--dots-value-stray);
+}
+
+/* The blank heading. Its marker moves and is colored like the tile in the name. */
+.blank path {
+    stroke-width: 3.6;
+}
+
+.blank .marker {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: calc(100% * 4 / 48);
+    background: var(--dots-tile);
+    will-change: transform;
+}
+
+.blank .marker path {
+    stroke: var(--dots-value);
+    stroke-width: 6.6;
 }
 
 .intro {
