@@ -1,11 +1,11 @@
 // The dots of the name: where they are and which number each one stands for.
 // Shared by build.mjs, which draws them, and js/tiles.js, which opens tiles.
 
-// Size of a cell in SVG units, and cells along the side of a tile.
-export const UNIT = 10;
+// Cells along the side of a tile, and the size of a cell in the open tile's SVG.
 export const TILE = 8;
+export const CELL = 20;
 // How far below the top of its cell a number's baseline sits.
-const BASELINE = 8.1;
+const BASELINE = 16.2;
 // The sweep stops on this tile of the middle row. It covers the last N of
 // BRANDON in both shapes, so the name stays readable.
 export const REST = 7;
@@ -82,8 +82,8 @@ export function tileText(cells, shape, tile) {
             const value = cells[row * TILE + y][column * TILE + x];
             if (!value) continue;
             const part = isLetter(value) ? letter : stray;
-            part.x.push((x + 0.5) * UNIT);
-            part.y.push(y * UNIT + BASELINE);
+            part.x.push((x + 0.5) * CELL);
+            part.y.push(y * CELL + BASELINE);
             part.text += value % 10;
         }
     }

@@ -256,7 +256,7 @@ h1 {
 
 .tile text {
     fill: var(--dots-value);
-    font-size: 9.2px;
+    font-size: 18.4px;
     font-weight: 600;
     text-anchor: middle;
 }

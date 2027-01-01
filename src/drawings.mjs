@@ -1,5 +1,8 @@
 // Draws every dot on the site as SVG: the name and the figures.
-import { UNIT, TILE, REST, SHAPES, buildCells, isLetter, tilesAcross, tileText } from '../js/grid.js';
+import { CELL, TILE, REST, SHAPES, buildCells, isLetter, tilesAcross, tileText } from '../js/grid.js';
+
+// Size of a cell in the name and the figures, in SVG units.
+const UNIT = 10;
 
 const num = (n) => String(+n.toFixed(2)).replace(/^0\./, '.');
 
@@ -39,7 +42,7 @@ function name(key) {
     const pick = (test) => cells.flatMap((row, y) => row.flatMap((value, x) => (value && test(value) ? [[x, y]] : [])));
     const { column, row, parts } = tileText(cells, shape, tilesAcross(shape) + REST);
     const tile = (attributes) =>
-        `<svg class="tile" viewBox="0 0 ${TILE * UNIT} ${TILE * UNIT}" ${attributes}>`
+        `<svg class="tile" viewBox="0 0 ${TILE * CELL} ${TILE * CELL}" ${attributes}>`
         + parts.map(({ x, y, text }, i) => `<text${i ? ' class="aside"' : ''} x="${x.join(' ')}" y="${y.join(' ')}">${text}</text>`).join('')
         + '</svg>';
 
